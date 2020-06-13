@@ -1,6 +1,6 @@
 Welcome to the katacoda-scenarios wiki!
 
-### [Journal](https://github.com/pflegende/katacoda-scenarios/wiki/Journal)
+### [Journal](https://github.com/pflegende/katacoda-scenarios/wiki/Journal-katacoda)
 
 ### LL:
 
