@@ -15,7 +15,7 @@ cli install = pause
 
 ---
 
-next: 
+**next**: 
 
 The CLI is designed to help you create and manage scenarios on Katacoda. More details can be found at npmjs.com/package/katacoda-cli. Use NPM to download and install the CLI with the following command:
 
