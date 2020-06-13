@@ -1,4 +1,4 @@
-Start with finding by goo for "docker labs"
+Start with finding by goo for "docker labs"  -may be: 13 Juni 2020 18:00
 [katacoda](https://www.katacoda.com)
 
 sy with github = ok
