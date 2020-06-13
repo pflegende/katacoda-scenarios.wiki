@@ -2,7 +2,7 @@ Welcome to the katacoda-scenarios wiki!
 
 ### [Journal-Docker ](https://github.com/pflegende/katacoda-scenarios/wiki/Journal-Docker)
 
-### [Journal](https://github.com/pflegende/katacoda-scenarios/wiki/Journal-katacoda)
+### [Journal](https://github.com/pflegende/katacoda-scenarios/wiki/Journal-katacoda)  - _paused since 13 Juni 2020 19:29_ -
 
 ### LL:
 
