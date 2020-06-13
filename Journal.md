@@ -7,3 +7,9 @@ katacoda touch github repo = ok
 
 cli install = pause
 [to inst cli  somewhere, could be in doorm?](https://www.katacoda.com/profile/create-first-scenario/cli)
+
+next: 
+
+The CLI is designed to help you create and manage scenarios on Katacoda. More details can be found at npmjs.com/package/katacoda-cli. Use NPM to download and install the CLI with the following command:
+
+`npm install katacoda-cli --global`
