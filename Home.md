@@ -1,0 +1,7 @@
+Welcome to the katacoda-scenarios wiki!
+
+### Journal 
+
+### LL:
+
+ [katacoda home](https://www.katacoda.com/profile/create-first-scenario/cli)
